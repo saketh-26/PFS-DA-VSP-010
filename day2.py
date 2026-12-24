@@ -45,6 +45,13 @@ print(d)
 #a,b,c,d = 9,4.5,'codegnan',true #raises NameError
 #print(d)
 """
+a,b,c = "Codegnan",9,45
+print(a)
+
+
+
+
+
 #Identifiers -->Names given to variables,functions,classes,modules.....
 #They also follow the rules of variables...
 
